@@ -21,7 +21,7 @@ class Config:
     tg_bot: TelegramBotConfig
 
 def load_config() -> Config:
-    return Config(tg_bot=TelegramBotConfig(token="6539551104:AAEb3Sre042AhUnOiGE78_HVk6h2vtxxBng"))
+    return Config(tg_bot=TelegramBotConfig(token="your bot token"))
 
 logger = logging.getLogger(__name__)
 

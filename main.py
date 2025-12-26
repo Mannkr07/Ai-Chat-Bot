@@ -10,9 +10,8 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 from database import question_fetcher, solution, score_updater
 import asyncio
 
-token = '6723215363:AAHWFqM1OgNFFZ5vxCjwRGZSGKsA3ebeF_4'
-#token='6490021167:AAEGZFo0IzCDa6VIhNbL3ObMBos8y6pTZi4'
-ADMIN_ID = 5906012237
+token = 'your bot token'
+ADMIN_ID = 'your admin id'
 dp = Dispatcher()
 bot = Bot(token, parse_mode=ParseMode.HTML)
 
